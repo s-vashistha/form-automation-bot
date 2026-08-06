@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><title>My Submissions</title></head>
+<body>
+<h1>My Submissions</h1>
+<table id="submissions-table">
+  <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Experience</th><th>Submitted</th></tr></thead>
+  <tbody>
+  {% for s in submissions %}
+    <tr class="submission-row" data-id="{{ s.id }}">
+      <td>{{ s.full_name }}</td>
+      <td>{{ s.email }}</td>
+      <td>{{ s.preferred_role }}</td>
+      <td>{{ s.experience_years }}</td>
+      <td>{{ s.submitted_at }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</body></html>

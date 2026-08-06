@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><title>Review & Submit</title></head>
+<body>
+<h1>Step 3 of 3: Review &amp; Submit</h1>
+<div id="review-summary">
+  <p id="review-name">Name: {{ data.full_name }}</p>
+  <p id="review-email">Email: {{ data.email }}</p>
+  <p id="review-phone">Phone: {{ data.phone }}</p>
+  <p id="review-role">Role: {{ data.preferred_role }}</p>
+  <p id="review-experience">Experience: {{ data.experience_years }} years</p>
+</div>
+<form method="POST" action="/form/review">
+  <button type="submit" id="submit-btn">Confirm & Submit</button>
+</form>
+</body></html>
